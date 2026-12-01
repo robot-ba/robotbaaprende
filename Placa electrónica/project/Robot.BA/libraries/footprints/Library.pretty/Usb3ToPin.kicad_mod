@@ -1,0 +1,180 @@
+(footprint "Usb3ToPin"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5921bdb3-9764-4d7c-b4c8-7e954e69e902")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "USB_Module_4_pins"
+		(at 3.82 6.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e16fcd27-242e-4a1e-9796-3f786064de2e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2926ba43-bb9b-4281-a618-9ec99bfa14a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce545636-4580-435e-b4d0-ecc56c7bd96b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files)
+	(fp_rect
+		(start -2.1 -2.015)
+		(end 9.8 9.015)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "38a75036-ac51-4320-9624-3dda24f15048")
+	)
+	(fp_rect
+		(start -2.3 -2.27)
+		(end 10.04 10.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a58e7f0a-c01f-4ff9-8694-c8899053b1ac")
+	)
+	(fp_text user "V"
+		(at -0.54 3.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1fada13d-3839-465c-a9dc-322446e08cbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "G"
+		(at 7.05 3.04 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2519894c-5769-4f3e-b1c1-bc7e3c321bbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "D-"
+		(at 1.453334 3.06 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "404294cd-871a-404a-b403-bac15b83df5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "D+"
+		(at 4.077143 3.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9999ddfc-dd5f-4ed2-9113-59bdccf173f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "A0" thru_hole roundrect
+		(at 0 0)
+		(size 1.8 2.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "4748789c-0487-43c4-9d26-debd4b6341b5")
+	)
+	(pad "A1" thru_hole roundrect
+		(at 2.54 0)
+		(size 1.8 2.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "b8b705fa-65db-4d6b-b016-a943ee7d7841")
+	)
+	(pad "A2" thru_hole roundrect
+		(at 5.08 0)
+		(size 1.8 2.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "3b60bb59-7c3f-48fb-831f-ad4aed8007cf")
+	)
+	(pad "A3" thru_hole roundrect
+		(at 7.62 0)
+		(size 1.8 2.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "d2a95573-6ef2-4d9a-9eb5-035e42cc56b9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dModels/PCB USB-C.stp"
+		(offset
+			(xyz 4 -3.5 0)
+		)
+		(scale
+			(xyz 1 1.1 0.8)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)

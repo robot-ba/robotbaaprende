@@ -1,0 +1,268 @@
+(footprint "Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Molex KK-254 Interconnect System, old/engineering part number: AE-6410-02A example for new part number: 22-27-2021, 2 Pins (http://www.molex.com/pdm_docs/sd/022272021_sd.pdf), generated with kicad-footprint-generator")
+	(tags "connector Molex KK-254 vertical")
+	(property "Reference" "REF**"
+		(at 1.04 4.4 0)
+		(layer "F.SilkS")
+		(uuid "3f902663-c428-420a-8a50-ed05d9ccdadc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Button_Play"
+		(at 1.54 -4.5 0)
+		(layer "F.SilkS")
+		(uuid "3ab48a12-7b78-4937-9ce2-8653bed487f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "118e36b8-e8e4-4733-bc50-0ac975c63357")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x02, script generated"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bda59617-0e0f-4cde-96c6-ef5e10982dff")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.67 -2)
+		(end -1.67 2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ecfa7000-36e0-4a70-99ee-05fb5a44813e")
+	)
+	(fp_line
+		(start -0.8 -3.03)
+		(end -0.8 -2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89b65a79-2a59-4bf6-8e9d-3ec925779f20")
+	)
+	(fp_line
+		(start -0.8 -2.43)
+		(end 0.8 -2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa73bb28-538f-4f29-ac66-1dfda54d5f84")
+	)
+	(fp_line
+		(start 0 1.99)
+		(end 2.54 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d074cde-77b7-4647-84af-408eec54601d")
+	)
+	(fp_line
+		(start 0 2.99)
+		(end 0 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fab3db33-844a-42d1-a4a5-819da3ddcc2d")
+	)
+	(fp_line
+		(start 0.25 2.99)
+		(end 0.25 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e52ba107-cf2d-4310-b21a-c6f579706cd1")
+	)
+	(fp_line
+		(start 0.8 -2.43)
+		(end 0.8 -3.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d846308c-fee8-4198-a83a-12cb09937ae1")
+	)
+	(fp_line
+		(start 1.74 -3.03)
+		(end 1.74 -2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa14e61b-55c5-4fc5-a032-75e0c7d58074")
+	)
+	(fp_line
+		(start 1.74 -2.43)
+		(end 3.34 -2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e46d58f-77ce-4075-9df8-033f218107e9")
+	)
+	(fp_line
+		(start 2.29 2.99)
+		(end 2.29 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f0549f2-d899-407a-8a9a-cdcb72970ba6")
+	)
+	(fp_line
+		(start 2.54 1.99)
+		(end 2.54 2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a15d7963-dd13-4d28-a2f9-3ea5e3b5c5c2")
+	)
+	(fp_line
+		(start 3.34 -2.43)
+		(end 3.34 -3.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "211538a4-1a54-4664-b235-99d442ac1ad6")
+	)
+	(fp_rect
+		(start -1.38 -3.03)
+		(end 3.92 2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ef9c7648-bef5-44ef-8d01-bfe0a08b12d0")
+	)
+	(fp_rect
+		(start -1.77 -3.42)
+		(end 4.32 3.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5c7dc9f8-9bce-4a8d-9f0b-943ae0bfb185")
+	)
+	(fp_line
+		(start -1.27 -0.5)
+		(end -0.562893 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c256427-239a-4a65-a7b3-ecd877b7c388")
+	)
+	(fp_line
+		(start -0.562893 0)
+		(end -1.27 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "81f72b4e-e09e-4a23-a4b7-9d045c679daf")
+	)
+	(fp_rect
+		(start -1.27 -2.92)
+		(end 3.81 2.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0313e59c-1f5a-4548-851f-e334b9d42a07")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.27 -2.22 0)
+		(layer "F.Fab")
+		(uuid "6f2777ec-1527-436f-91df-f7ae2292cd68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.9 3)
+		(drill 1.19)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.143678)
+		(uuid "50642fe6-12ae-4743-abb7-aaa338023270")
+	)
+	(pad "2" thru_hole oval
+		(at 2.54 0)
+		(size 1.9 3)
+		(drill 1.19)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "13099ac1-583c-43bb-83e8-1ba8d02aed79")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dModels/Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
